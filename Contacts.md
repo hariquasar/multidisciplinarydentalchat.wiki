@@ -1,2 +1,2 @@
-* Create New Contact
+* [Create New Contact](https://github.com/hariquasar/multidisciplinarydentalchat/wiki/Create-New-Contact)
 * Import
