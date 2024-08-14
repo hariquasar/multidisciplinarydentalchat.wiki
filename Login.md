@@ -1,7 +1,5 @@
 # Login to ManyChat
 
-***
-
 1. Go to [https://manychat.com/](https://manychat.com/)
 
 2. Press the Sign in Button
