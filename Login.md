@@ -10,7 +10,7 @@
 
 ![圖片](https://github.com/user-attachments/assets/5c605d31-3ec7-4c30-84ba-b238d0d45a27)
 
-4. Login the credentials provided [Here](https://docs.google.com/spreadsheets/d/1-8Ovh4zNjwAM3puO_5W3kO8GPFlBJkM1Sn7xPl5HGnk/edit?usp=sharing)
+4. Login the credentials provided in Whatsapp
 
 5. Press "以Suite的身份繼續"
 
